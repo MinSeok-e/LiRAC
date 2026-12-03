@@ -1,0 +1,78 @@
+{
+  "offline_api_calls": 0,
+  "unit_integration_tests": 11,
+  "exact_original_prompt_requests": 16512,
+  "bitwise_equal_original_graphs": 20,
+  "main_independent_pip_spectral_fits": 100,
+  "all_suites_original_environment_spectral_fits": 1100,
+  "main_environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.4.2",
+    "threads": 1
+  },
+  "reference_mismatches": [],
+  "macro_results": [
+    {
+      "method": "spectral",
+      "ACC": 59.89842132633081,
+      "NMI": 67.11980262217946,
+      "ARI": 48.60116154140999
+    },
+    {
+      "method": "gpt5mini",
+      "ACC": 66.50808341346576,
+      "NMI": 73.55889203912393,
+      "ARI": 57.46268626978068
+    },
+    {
+      "method": "fixed_cutoff",
+      "ACC": 65.16647249175783,
+      "NMI": 71.83321453183332,
+      "ARI": 55.92851751207377
+    },
+    {
+      "method": "embedding_order",
+      "ACC": 58.64925700316163,
+      "NMI": 66.63583999167702,
+      "ARI": 48.27206590393481
+    },
+    {
+      "method": "gemini",
+      "ACC": 66.43683302389313,
+      "NMI": 73.19227548382767,
+      "ARI": 57.954931081565064
+    },
+    {
+      "method": "qwen9b",
+      "ACC": 64.15799957428347,
+      "NMI": 70.47770742732587,
+      "ARI": 54.40143034715216
+    },
+    {
+      "method": "qwen35b",
+      "ACC": 65.58607653953595,
+      "NMI": 70.93797330607116,
+      "ARI": 55.654410118951034
+    },
+    {
+      "method": "budget_10",
+      "ACC": 60.65139776364656,
+      "NMI": 67.59583079502957,
+      "ARI": 49.63299341004857
+    },
+    {
+      "method": "budget_30",
+      "ACC": 62.390081214274645,
+      "NMI": 68.6662644695607,
+      "ARI": 51.530407314287956
+    },
+    {
+      "method": "budget_50",
+      "ACC": 64.28686540177964,
+      "NMI": 70.04678019684835,
+      "ARI": 54.11139338794995
+    }
+  ]
+}

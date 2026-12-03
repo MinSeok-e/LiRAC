@@ -1,0 +1,16 @@
+SYSTEM:
+You rank candidates semantically and select a single SAME/DIFFERENT prefix boundary under the supplied task criterion. Use only the supplied texts. Candidate IDs are opaque.
+
+USER:
+Rank all candidates from most to least likely to express the same task-specific latent category as the anchor. The ranking must contain every candidate ID exactly once. Inspect the entire ranked list, then choose one integer cutoff c from 0 through 20. Ranks 1 through c will be classified as SAME; ranks c+1 through 20 will be classified as DIFFERENT. Choose the boundary expected to give the best SAME-class F1: retain as many truly SAME candidates as possible without including too many DIFFERENT candidates. Do not stop merely because one early candidate is ambiguous; the ranking can contain occasional local errors, so judge the whole list before choosing the best overall prefix boundary. Do not prefer a small cutoff by default. A cutoff of 0 is valid when none are SAME, and 20 is valid when all are SAME. Shared broad vocabulary or domain alone is insufficient when the task-relevant action, object, operational state, constraint, intent, emotion, or category differs. Return only the requested structured output.
+
+Illustrative cutoff example (a hypothetical 8-candidate ranking, not labels for the actual candidates): if the relationships in rank order are SAME, SAME, DIFFERENT, SAME, SAME, SAME, SAME, DIFFERENT, choose cutoff c=7 rather than c=2. This includes one DIFFERENT candidate but retains all six SAME candidates, giving higher SAME-class F1 than stopping at the first DIFFERENT candidate.
+
+Task criterion:
+{unchanged dataset criterion}
+
+Anchor:
+{anchor text JSON}
+
+Candidates:
+{20 candidate texts in original shuffled input order}

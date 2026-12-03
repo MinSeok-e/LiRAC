@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+<title id="title">LiRAC: local LLM judgments become a spectral clustering graph</title>
+<desc id="desc">Retrieve twenty neighbors per document, obtain ranking and cutoff from one LLM response, calculate sigmoid edge weights, symmetrize and use spectral clustering with cluster QR.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#34516c"/></marker></defs>
+<rect width="1120" height="330" rx="16" fill="#f7fafc"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#17324b">
+<text x="35" y="43" font-size="25" font-weight="700">LiRAC: from document neighbors to a semantic graph</text>
+<g stroke="#93aabd" stroke-width="1.5" fill="white">
+<rect x="35" y="82" width="205" height="163" rx="12"/>
+<rect x="285" y="82" width="230" height="163" rx="12"/>
+<rect x="560" y="82" width="255" height="163" rx="12"/>
+<rect x="860" y="82" width="225" height="163" rx="12"/>
+</g>
+<g stroke="#34516c" stroke-width="2" marker-end="url(#arrow)">
+<path d="M242 164 H278"/><path d="M517 164 H553"/><path d="M817 164 H853"/>
+</g>
+<g font-size="19" font-weight="700"><text x="55" y="115">1. Retrieve</text><text x="305" y="115">2. Compare with LLM</text><text x="580" y="115">3. Weight the graph</text><text x="880" y="115">4. Cluster</text></g>
+<g font-size="15"><text x="55" y="148">Every document as anchor</text><text x="55" y="174">20 nearest neighbors</text><text x="55" y="202">Frozen text embeddings</text>
+<text x="305" y="148">One response per anchor</text><text x="305" y="174">Listwise ranking</text><text x="305" y="202">+ adaptive Same cutoff</text>
+<text x="580" y="148">Sigmoid(rank, cutoff)</text><text x="580" y="174">W = (A + Aᵀ) / 2</text><text x="580" y="202">Keep weak outside edges</text>
+<text x="880" y="148">Spectral embedding</text><text x="880" y="174">cluster_qr assignment</text><text x="880" y="202">K document clusters</text>
+</g><text x="35" y="289" font-size="16" fill="#4f6577">No gold labels in retrieval or LLM prompts. Labels are used only to evaluate the final partition.</text>
+</g></svg>

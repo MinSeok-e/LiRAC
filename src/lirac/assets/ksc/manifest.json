@@ -1,0 +1,105 @@
+{
+  "format_version": 1,
+  "paper": "Spectral Clustering with LLM-Based Document Semantic Graphs",
+  "embedding_model": "text-embedding-3-small",
+  "prompt_version": "raw20-joint-ranking-cutoff-same-f1-one-example-v1",
+  "datasets": {
+    "bank77": {
+      "n_documents": 3080,
+      "n_clusters": 77,
+      "criterion": "Identify online-banking customer-support intents. Distinguish the action, financial object, and operational state, such as pending, declined, reversed, missing, or unrecognized."
+    },
+    "clinic": {
+      "n_documents": 4500,
+      "n_clusters": 150,
+      "criterion": "Identify the user's underlying assistant intent or requested information. Preserve fine-grained differences between semantically adjacent requests."
+    },
+    "goemo": {
+      "n_documents": 2984,
+      "n_clusters": 27,
+      "criterion": "Identify the expressed emotion category or closely related emotional state rather than the literal event being discussed."
+    },
+    "massive_D": {
+      "n_documents": 2974,
+      "n_clusters": 18,
+      "criterion": "Identify the broad virtual-assistant task domain represented by each utterance, such as media, transport, communication, or device control."
+    },
+    "massive_I": {
+      "n_documents": 2974,
+      "n_clusters": 59,
+      "criterion": "Identify the specific virtual-assistant intent, including the requested action, object, and relevant state or constraint."
+    }
+  },
+  "files": {
+    "bank77/baseline_cosine.npz": "361f3b14a109604d6f141365e90c19af25dff8487e41bb3004dd85235c57f8b5",
+    "bank77/gemini.npz": "3444e45999c1d415f2bb724a684ff0dbc140c3c34c5fef48073e5201a318e739",
+    "bank77/gpt5mini.npz": "0e92a2e5ef6fda31d92571de2a22c5e6742d4376cdffc6981d597a38902734d2",
+    "bank77/inputs.npz": "8a5b5316ed7a7b95f8b9fba53cd7934d5b4ad6d7f6127654694a118395246328",
+    "bank77/qwen35b.npz": "57deb7ffd43734fb153a599ffac45538fdfcc76f6ae3707ecd0d77327d141265",
+    "bank77/qwen9b.npz": "f5795e5ae57b2bd9b0aed237474b3194acbafd0f181534ff250788d403bfc8eb",
+    "bank77/reference_partitions.npz": "43287acd8c5a8ef5d4f0892bb9f52b68e7340ad3db7e729bdd2daad11f6f4df7",
+    "clinic/baseline_cosine.npz": "4df110c187ca91185212720cd4d8a7e53c29feb0d1b670476f1c1a4698d965a3",
+    "clinic/gemini.npz": "f99b9b2d5c7cade196385383bb097c1027d8a8da191a0a397642e01e967ef220",
+    "clinic/gpt5mini.npz": "81ce89d770eaec653786506b3148abf9100204a6305a3e26d24e62ba00c4a66f",
+    "clinic/inputs.npz": "1474e1cfce00453d0232d03bbb13f8a51ea753ca60ecf15eb4bfcbdde3565e12",
+    "clinic/qwen35b.npz": "dcb408bfb6a4ff3adc865fad1f44230113464d9e4ba93e265357cc849646c0e4",
+    "clinic/qwen9b.npz": "879745913e6aea690b0a5f86c76229cc30d64903c2b112fd7fba48f28fce7ca6",
+    "clinic/reference_partitions.npz": "0acde2a2e358636290de21c845865f322155191507a717300d8c3b5cb18eabbe",
+    "goemo/baseline_cosine.npz": "2dc6a569f92ab3ff821f651858f2e02172601fe015e318faf7987c886fa5552b",
+    "goemo/gemini.npz": "70ec829c1e32af57e4bb4dc49a4b5c559e118cee11eab14412f1b1451ca94860",
+    "goemo/gpt5mini.npz": "fcee3fc563d8fc2cce1c3d931059f399dfcb9ff36a69ac2e38400dfa4525065c",
+    "goemo/inputs.npz": "ce0fe2043c870cac4fd41383ad2e2bed45f987daf7e8df10bd24eeb6593f6151",
+    "goemo/qwen35b.npz": "c4d3eadcc18832121d402d9ecbf81beb266327a656eb66d1b72f3d2aa121b2ff",
+    "goemo/qwen9b.npz": "582b04a931670f85892e03dee74842473576084eacfb9f38113fc3801523d383",
+    "goemo/reference_partitions.npz": "45f7675430e300e2cbe64b83a45de73574605272e533267f1d304c14a3efb571",
+    "massive_D/baseline_cosine.npz": "ba67849bf54537eb475b108054b508049f4127873394ced38d36d2500da1cbb9",
+    "massive_D/gemini.npz": "dd598ee90bc92843cc5f3b430f2334b879854ce8c07a90d1c11cef5c71e0e0d9",
+    "massive_D/gpt5mini.npz": "5f2187e323bb78dc968983460ab35bfdff2e09f93e63777908c5be9580a0526c",
+    "massive_D/inputs.npz": "81d42ab9802f9afe07ed798614ac5fde4eb32a4178d253a644bf888a8d6add60",
+    "massive_D/qwen35b.npz": "f4620dc067531faef2ce8ab3c329218f1f428c4a872c1fde8e65b435bcf78b1c",
+    "massive_D/qwen9b.npz": "b7c7ee1f3063dfcc6a2b447b05f91711f430710d3eed36fa92746bce2def7447",
+    "massive_D/reference_partitions.npz": "a0253b86b09d8cde0b2677cf9dc7edaa1004ddbb48508e70054844558ca1992b",
+    "massive_I/baseline_cosine.npz": "57077ff5417c5b6b3a9713e2c2273f6ca550b1ac4cb9a4c554f8fd05c552a78d",
+    "massive_I/gemini.npz": "08e101002b1dac50104f862e5068538282edc776c548d643bebbf1bfaafa7be2",
+    "massive_I/gpt5mini.npz": "c058e43c066aa0b8f6f1cf48cc3eb6e578dca13334a0c9a552600decf927e108",
+    "massive_I/inputs.npz": "7c1f71bfe3a88e83645c0723f72a76d68fed0512183a4d1a821b2d8cf24e9a61",
+    "massive_I/qwen35b.npz": "6d268f35c4f74a7206b10b5a0a97c76515e204f1a2a2e7c4efa9d2e37359853d",
+    "massive_I/qwen9b.npz": "b7b39485d493cff6104f0f27513996dc96a296cf52dde401d542ae13195dd8a0",
+    "massive_I/reference_partitions.npz": "cb3aaba825705f01bab3edc033ef21f468de2987096d70ea2f046715a6e86fbf",
+    "expected.json": "2441613feb004964db9d23a874a875814be413f55362e5f0e4f3c181edff8e1a"
+  },
+  "provenance": {
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/bank77/ranking_cutoff.npz": "0e92a2e5ef6fda31d92571de2a22c5e6742d4376cdffc6981d597a38902734d2",
+    "experiments/0928_raw20_joint_f1_example/results/prepared/bank77/inputs.npz": "f26977c0e0c0d54f3fbb8d181fb5e8d716c432c5b99c6a695fbc3f8b1d724502",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/bank77/RESULT.json": "d9b8401bc1c5bbdcce338a00b3a7acea19ec67e9a48b392a3680bca903ae17ae",
+    "KSC/baseline/results/bank77/spectral_knn20_union_cosine.npz": "361f3b14a109604d6f141365e90c19af25dff8487e41bb3004dd85235c57f8b5",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/clinic/ranking_cutoff.npz": "81ce89d770eaec653786506b3148abf9100204a6305a3e26d24e62ba00c4a66f",
+    "experiments/0928_raw20_joint_f1_example/results/prepared/clinic/inputs.npz": "cf0e058bdaa9d6abf71c538f53456f144147d515952ebac2bfea200dfd12bad3",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/clinic/RESULT.json": "3958e1de8b803fecf9ed98281493c78daef1fd285bdc3db711fa92e21d663217",
+    "KSC/baseline/results/clinic/spectral_knn20_union_cosine.npz": "4df110c187ca91185212720cd4d8a7e53c29feb0d1b670476f1c1a4698d965a3",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/goemo/ranking_cutoff.npz": "fcee3fc563d8fc2cce1c3d931059f399dfcb9ff36a69ac2e38400dfa4525065c",
+    "experiments/0928_raw20_joint_f1_example/results/prepared/goemo/inputs.npz": "086355fe66c79cae99600613154bcc84be23aaa7f53efc4d37c7c6770d8e8ea9",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/goemo/RESULT.json": "f8bb7bd79ad041113bf2147d25c62febbf3d5518212d6e8df9ffba3eb22ee772",
+    "KSC/baseline/results/goemo/spectral_knn20_union_cosine.npz": "2dc6a569f92ab3ff821f651858f2e02172601fe015e318faf7987c886fa5552b",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/massive_D/ranking_cutoff.npz": "5f2187e323bb78dc968983460ab35bfdff2e09f93e63777908c5be9580a0526c",
+    "experiments/0928_raw20_joint_f1_example/results/prepared/massive_D/inputs.npz": "31c42c803e32732bbbf104e0a73a3f24d34573163ce58097668060b1bb1a6c04",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/massive_D/RESULT.json": "fd13c046e64ee9b1c7a91905e55057ea2f372d7c6de1d6d9c67da8ceefa5aab7",
+    "KSC/baseline/results/massive_D/spectral_knn20_union_cosine.npz": "ba67849bf54537eb475b108054b508049f4127873394ced38d36d2500da1cbb9",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/massive_I/ranking_cutoff.npz": "c058e43c066aa0b8f6f1cf48cc3eb6e578dca13334a0c9a552600decf927e108",
+    "experiments/0928_raw20_joint_f1_example/results/prepared/massive_I/inputs.npz": "d9bd986bdd6c9e41f2858ae3c955d031f18457633994c144a4fadf77194822a2",
+    "experiments/0928_raw20_joint_f1_example/results/evaluation/massive_I/RESULT.json": "441313f8a512ead962d9d8f0f2729ef12cf01427b179179a08cb22797b1fafaf",
+    "KSC/baseline/results/massive_I/spectral_knn20_union_cosine.npz": "57077ff5417c5b6b3a9713e2c2273f6ca550b1ac4cb9a4c554f8fd05c552a78d"
+  },
+  "contains_document_text": false,
+  "notes": [
+    "KSC historical prompt; not the later C prompt.",
+    "No API credentials, raw prompts, reasoning traces or document text are exported.",
+    "Labels are anonymous class indices used only for evaluation. Document indices refer to the frozen row order."
+  ],
+  "original_numerical_environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.4.2"
+  }
+}

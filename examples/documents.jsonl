@@ -1,0 +1,24 @@
+{"id":"d00","text":"My card payment was declined."}
+{"id":"d01","text":"Why did the terminal reject my debit card?"}
+{"id":"d02","text":"I tried to pay but the card transaction failed."}
+{"id":"d03","text":"The merchant cannot accept my card payment."}
+{"id":"d04","text":"My transfer has been pending for two days."}
+{"id":"d05","text":"When will my bank transfer finish processing?"}
+{"id":"d06","text":"The money I sent has not arrived yet."}
+{"id":"d07","text":"An outgoing transfer is still marked pending."}
+{"id":"d08","text":"How can I change the PIN on my card?"}
+{"id":"d09","text":"I want to set a new card PIN."}
+{"id":"d10","text":"Where do I reset my debit card PIN?"}
+{"id":"d11","text":"Can I replace my existing card PIN?"}
+{"id":"d12","text":"Please cancel my standing order."}
+{"id":"d13","text":"How do I stop an automatic recurring transfer?"}
+{"id":"d14","text":"I no longer want this monthly payment to run."}
+{"id":"d15","text":"Delete the recurring bank transfer I scheduled."}
+{"id":"d16","text":"What exchange rate will apply to my currency conversion?"}
+{"id":"d17","text":"How many euros will I get for these dollars?"}
+{"id":"d18","text":"Where can I check your conversion rate?"}
+{"id":"d19","text":"Tell me the rate for exchanging pounds to dollars."}
+{"id":"d20","text":"My debit card was stolen."}
+{"id":"d21","text":"I cannot find my wallet and need to freeze my card."}
+{"id":"d22","text":"Someone took my card; please block it."}
+{"id":"d23","text":"I lost my bank card and need a replacement."}
