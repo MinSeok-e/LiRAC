@@ -143,12 +143,13 @@ This release preserves the **KSC experiment version**. Later prompt-C, embedding
 |:---|:---|
 | [한국어 안내](docs/README.ko.md) | 연구 소개와 빠른 실행 |
 | [Usage guide](docs/usage.md) | Installation, reproduction, custom data, API settings, and caching |
+| [Code guide](docs/code_guide.md) | File responsibilities, array shapes, data flow, and optimization notes |
 | [Experimental protocol](docs/protocol.md) | Dataset subsets, graph construction, seeds, metrics, and ablations |
 | [Artifact reference](docs/artifacts.md) | Saved rankings, cutoffs, graphs, and file formats |
 | [Validation](docs/validation.md) | Reproduction checks and result files |
 | [Source trace](docs/source_trace.md) | Relationship to the original experiment code |
 
-For development, install `python -m pip install -e '.[dev]'` and run `pytest -q`. Tests and CI run offline without credentials.
+For development, follow the [code guide](docs/code_guide.md). Formatting, lint checks, tests, and CI run offline without credentials.
 
 ## Paper, data, and license
 

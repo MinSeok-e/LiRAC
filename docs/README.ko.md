@@ -89,6 +89,7 @@ lirac reproduce --suite ablation --verify --output outputs/ablation
 실행 가능한 비교 대상은 LiRAC과 기본 Spectral입니다. 논문에 수록된 다른 연구 방법의 독립 실행 코드는 이 패키지에 포함하지 않습니다.
 
 - [상세 사용법](usage.md): API 실행, 출력 파일, 재시도·캐시
+- [코드 구조 안내](code_guide.md): 파일별 역할, 읽는 순서, 자료 구조, 최적화 내용
 - [실험 설정](protocol.md): 데이터 구성, 그래프, 평가 지표, 반복 seed
 - [저장 파일 명세](artifacts.md): 순위·cutoff·평가 레이블과 그래프
 - [검증 결과](validation.md): 재현 성능과 자동 테스트

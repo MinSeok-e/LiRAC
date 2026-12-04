@@ -141,7 +141,11 @@ For evaluation, add `--labels path/to/labels.npy`. The label vector must follow 
 
 ```bash
 python -m pip install -e '.[dev]'
+ruff check src tests
+ruff format --check src tests
 pytest -q
 ```
 
 Tests cover graph weights and symmetry, partial budgets, candidate validation, label exclusion, evaluation, and API-cache behavior using mocked responses. CI runs offline and needs no credentials. See [validation](validation.md) for the checks performed on this release.
+
+The [code guide](code_guide.md) explains each module, the main arrays, and the path from a saved LLM decision to a graph and cluster assignment.

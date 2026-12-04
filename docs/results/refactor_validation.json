@@ -1,0 +1,98 @@
+{
+  "release_version": "0.1.1",
+  "validated_on": "2026-12-04",
+  "compared_with_commit": "d405901e17a9b25319669aaa6a81004949a1ee4d",
+  "live_api_calls": 0,
+  "tests_passed": 31,
+  "ruff_checks_passed": true,
+  "bitwise_identical_graphs": 105,
+  "prompt_equivalence": {
+    "cases": 16512,
+    "texts": "synthetic texts, using every archived candidate presentation order",
+    "prompt_constants_and_json_schema_identical": true
+  },
+  "identical_retry_scenarios": 10,
+  "candidate_metrics_identical": true,
+  "legacy_cache_reused_without_api_client": true,
+  "all_suites": {
+    "spectral_fits": 1100,
+    "arpack_only_fits": 1100,
+    "datasets": [
+      {
+        "dataset": "bank77",
+        "spectral_fits": 220,
+        "reference_mismatches": 0
+      },
+      {
+        "dataset": "clinic",
+        "spectral_fits": 220,
+        "reference_mismatches": 0
+      },
+      {
+        "dataset": "goemo",
+        "spectral_fits": 220,
+        "reference_mismatches": 0
+      },
+      {
+        "dataset": "massive_D",
+        "spectral_fits": 220,
+        "reference_mismatches": 0
+      },
+      {
+        "dataset": "massive_I",
+        "spectral_fits": 220,
+        "reference_mismatches": 0
+      }
+    ],
+    "max_absolute_ACC_NMI_reference_delta_pp": 4.263256414560601e-14,
+    "max_absolute_ACC_NMI_delta_from_previous_release_pp": 0.0
+  },
+  "independently_installed_wheel": {
+    "version": "0.1.1",
+    "dataset": "bank77",
+    "spectral_fits": 20,
+    "reference_mismatches": 0
+  },
+  "benchmarks": {
+    "scope": "CPU-only component checks; not end-to-end LLM or spectral speedups",
+    "graph_build": {
+      "dataset": "BANK77",
+      "repeats": 5,
+      "old_seconds": 0.12506387382745743,
+      "new_seconds": 0.009469516575336456,
+      "speedup": 13.206996664770488
+    },
+    "retrieval": [
+      {
+        "synthetic_shape": [
+          2000,
+          64
+        ],
+        "repeats": 3,
+        "old_seconds": 0.40684596449136734,
+        "new_seconds": 0.16345222294330597,
+        "speedup": 2.489081868482654
+      },
+      {
+        "synthetic_shape": [
+          3000,
+          1536
+        ],
+        "repeats": 3,
+        "old_seconds": 1.9321537092328072,
+        "new_seconds": 1.3244579657912254,
+        "speedup": 1.4588259945860547
+      }
+    ],
+    "dry_run_memory": {
+      "synthetic_documents": 1000,
+      "measurement": "tracemalloc peak bytes; prompt preparation only",
+      "before": 18517599,
+      "after": 2536041
+    }
+  },
+  "documentation": {
+    "local_markdown_links_checked": 67,
+    "overview_svg_valid": true
+  }
+}
